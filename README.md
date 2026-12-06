@@ -23,4 +23,4 @@ Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Jupyter No
 
 ## Upcoming Projects
 
-.....
+### 2. Credit Card Default Prediction
