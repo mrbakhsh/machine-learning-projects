@@ -21,6 +21,7 @@ Predicting used-car prices using vehicle characteristics such as manufacturer, m
 
 Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn · Jupyter Notebook
 
-## Upcoming Projects
 
-### 2. Credit Card Default Prediction
+### 2. Credit Card Default Prediction (In Progress)
+
+......
