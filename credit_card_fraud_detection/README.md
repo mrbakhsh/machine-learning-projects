@@ -23,10 +23,10 @@ The dataset has 284,807 transactions made by European cardholders over two days 
 
 ## Results
 
-| Model | CV AP | Test AP | Test ROC-AUC |
+| Model | CV AP (Mean ± SD) | Test AP | Test ROC-AUC |
 |---|---:|---:|---:|
-| **Random Forest (selected)** | **0.8482 ± 0.0219** | 0.8811 | 0.9475 |
-| HistGradientBoosting | [x ± x] | [x] | [x] |
+| **Random Forest (selected)** | **0.8466 ± 0.0221** | **0.88** | **0.98** |
+| HistGradientBoosting | 0.7460 ± 0.0284 | 0.73 | 0.96 |
 
 Random Forest on the test set (98 frauds among 56,962 transactions):
 
